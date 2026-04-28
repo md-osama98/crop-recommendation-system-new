@@ -1,0 +1,60 @@
+{
+  "crops": [
+    "Banana",
+    "Barley",
+    "Chickpea",
+    "Coffee",
+    "Cotton",
+    "Groundnut",
+    "Jute",
+    "Maize",
+    "Mango",
+    "Mustard",
+    "Onion",
+    "Potato",
+    "Rice",
+    "Soybean",
+    "Sugarcane",
+    "Sunflower",
+    "Tea",
+    "Tobacco",
+    "Tomato",
+    "Wheat"
+  ],
+  "soil_types": [
+    "Black",
+    "Clay",
+    "Loamy",
+    "Red",
+    "Sandy",
+    "Silt"
+  ],
+  "fertilizers": [
+    "Ammonium Sulphate",
+    "DAP",
+    "MOP (Muriate of Potash)",
+    "NPK 10-26-26",
+    "NPK 12-32-16",
+    "NPK 13-0-45",
+    "NPK 17-17-17",
+    "NPK 20-20-0",
+    "SSP (Single Super Phosphate)",
+    "Urea"
+  ],
+  "features": [
+    "Crop_enc",
+    "Soil_enc",
+    "Nitrogen",
+    "Phosphorus",
+    "Potassium",
+    "N_ratio",
+    "P_ratio",
+    "K_ratio",
+    "N_opt",
+    "P_opt",
+    "K_opt"
+  ],
+  "rf_accuracy": 98.83,
+  "gb_accuracy": 99.33,
+  "cv_accuracy": 98.93
+}
